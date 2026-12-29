@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+node_modules/
+dist/
+
+.vscode/
+.idea/
+
+.git_old_backup/
